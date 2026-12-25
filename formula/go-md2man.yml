@@ -1,5 +1,5 @@
 summary: A command-line tool to convert markdown into roff (man pages)
 webpage: https://github.com/cpuguy83/go-md2man
-version: 2.0.6 
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.3-amd64/releases/download/2025.07.25/go-md2man-2.0.6-openbsd-7.3-amd64.release.tar.xz 
-bin-sha: 3c5c84161f9f772667e10ba89d05a991a748874f93b1cacd8f365f86b127cc7b
+version: 2.0.7
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.3-amd64/releases/download/2026.12.25/go-md2man-2.0.7-openbsd-7.3-amd64.release.tar.xz
+bin-sha: 78d200f287d2f798e240dda1200d6fd41aee2cd9677cf8e008ca615ad9532f00
