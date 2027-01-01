@@ -1,5 +1,5 @@
 summary: Extremely Fast Compression algorithm
 webpage: http://www.lz4.org/
-version: 1.11.1
-bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.3-amd64/releases/download/2026.12.25/lz4-1.11.1-openbsd-7.3-amd64.release.tar.xz
-bin-sha: eadef7ebce6143563bea3746e348200d33fd35c950095a2f5f9211b2510378eb
+version: 1.12.0
+bin-url: https://github.com/leleliu008/uppm-package-repository-openbsd-7.3-amd64/releases/download/2027.01.01/lz4-1.12.0-openbsd-7.3-amd64.release.tar.xz
+bin-sha: 13d6ec89018900f755f2c2c457c6884c270c442ff3603077b0436968e3989689
